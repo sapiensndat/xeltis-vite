@@ -1,0 +1,85 @@
+.section {
+  padding: 5rem 2rem;
+  text-align: center;
+  background: none;
+}
+.section h2 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 900;
+  font-size: 4rem;
+  color: #FFFFFF;
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin-bottom: 2rem;
+}
+.project {
+  margin: 3rem auto;
+  max-width: 1000px;
+  position: relative;
+}
+.project h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #FFFFFF;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1rem;
+}
+.project-video {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+  border-radius: 10px;
+}
+.project-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+.project p {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  color: #D3D3D3;
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1.5rem;
+}
+.cta-button {
+  display: inline-block;
+  background: #FF0000;
+  color: #FFFFFF;
+  padding: 1rem 2rem;
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  transition: transform 0.3s, background 0.3s;
+}
+.cta-button:hover {
+  transform: scale(1.1);
+  background: #E60000;
+}
+@media (max-width: 768px) {
+  .section h2 {
+    font-size: 2.5rem;
+  }
+  .project h3 {
+    font-size: 1.8rem;
+  }
+  .project p {
+    font-size: 1.2rem;
+  }
+  .cta-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
+}

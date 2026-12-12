@@ -1,0 +1,38 @@
+.section {
+    padding: 5rem 2rem;
+    text-align: center;
+    background: none;
+  }
+  .section-content {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 2rem;
+  }
+  .section h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 3.5rem;
+    color: #FFFFFF;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    margin-bottom: 1rem;
+  }
+  .section p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    color: #D3D3D3;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.6);
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  @media (max-width: 768px) {
+    .section h2 {
+      font-size: 2.5rem;
+    }
+    .section p {
+      font-size: 1.2rem;
+    }
+    .section-content {
+      padding: 1.5rem;
+    }
+  }

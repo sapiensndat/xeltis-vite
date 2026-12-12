@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #1C2526; /* Fallback background */
+  font-family: 'Roboto', sans-serif;
+  color: #FFFFFF;
+}
+
+a {
+  color: #F5C518;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
