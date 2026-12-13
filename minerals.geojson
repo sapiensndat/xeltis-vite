@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Congo Cobalt", "mineral": "Cobalt" },
+      "geometry": { "type": "Point", "coordinates": [25, -5] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Australia Lithium", "mineral": "Lithium" },
+      "geometry": { "type": "Point", "coordinates": [120, -25] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "South Africa Gold", "mineral": "Gold" },
+      "geometry": { "type": "Point", "coordinates": [28, -26] }
+    }
+  ]
+}
